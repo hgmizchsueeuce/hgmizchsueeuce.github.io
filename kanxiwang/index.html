@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>看戏网官网在线观看_戏曲在线播放平台_看戏网高清戏曲直播大全</title>
+<meta name="description" content="看戏网官网在线观看入口，汇集京剧、豫剧、越剧、黄梅戏等高清戏曲在线播放与直播资源，支持手机电脑免费观看，每日更新名家名段。">
+<meta name="keywords" content="看戏网,看戏网官网在线观看,戏曲在线播放,戏曲直播,京剧豫剧越剧黄梅戏">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.kanxiwang.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="看戏网官网在线观看_戏曲在线播放平台">
+<meta property="og:description" content="看戏网官网在线观看，高清戏曲在线播放与直播，京剧、豫剧、越剧、黄梅戏每日更新。">
+<style>
+:root{
+  --ink:#1b2a4a;          /* 主色：黛蓝 */
+  --ink-2:#243a63;
+  --accent:#c8452f;       /* 点缀：朱红 */
+  --accent-2:#e08a2e;
+  --gold:#d8b25a;
+  --paper:#f4f6fa;        /* 中性背景 */
+  --card:#ffffff;
+  --line:#dfe5ef;
+  --text:#1f2634;
+  --muted:#5d6779;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,42,74,.09);
+  --shadow-lg:0 18px 44px rgba(27,42,74,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--text);background:var(--paper);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:4px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:.6em 1em;border-radius:8px;z-index:99}
+
+/* ---------- 顶部 ---------- */
+.topbar{background:var(--ink);color:#e8edf7;font-size:.82rem}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.topbar span{opacity:.85}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.04em;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:.95rem;
+  background:linear-gradient(135deg,var(--ink),var(--accent));box-shadow:0 4px 14px rgba(200,69,47,.32)
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;margin-left:auto}
+.nav ul a{display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--text);transition:.22s}
+.nav ul a:hover{background:#eef2f9;color:var(--ink)}
+.nav ul a[aria-current="true"]{background:var(--ink);color:#fff}
+.search{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .9rem;min-width:min(240px,52vw)}
+.search input{border:0;background:transparent;font-size:.9rem;padding:.28rem 0;width:100%;color:var(--text);min-width:0}
+.search input:focus{outline:0}
+.search button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.4rem .8rem;font-size:.84rem;cursor:pointer;transition:.2s;white-space:nowrap}
+.search button:hover{background:var(--ink)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;align-items:center;justify-content:center;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink-2) 52%,#33263a 100%);color:#f2f5fb;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(216,178,90,.24),transparent 55%),radial-gradient(circle at 8% 88%,rgba(200,69,47,.26),transparent 52%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.4rem 0 3rem}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:1.02rem;color:#d5dceb;max-width:36em}
+.badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem}
+.badge{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.28rem .8rem;font-size:.8rem;color:#e7ecf7}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;font-size:.95rem;font-weight:600;border:1.5px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(200,69,47,.34)}
+.btn-primary:hover{background:#a8341f;color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.16);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-cap{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;background:linear-gradient(transparent,rgba(12,18,30,.86));font-size:.85rem;color:#e9eef7}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.4rem,5vw,3.6rem) 0}
+.sec-head{margin-bottom:1.6rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:.35rem}
+.sec-head p{color:var(--muted);max-width:52em;margin:0}
+.bg-white{background:#fff}
+.bg-tint{background:#eef2f9}
+
+/* ---------- 统计条 ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:1rem}
+.stat b{display:block;font-size:1.5rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:#c9d2e4}
+
+/* ---------- 筛选标签 ---------- */
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.tag:hover{border-color:var(--ink);color:var(--ink)}
+.tag.active{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(265px,1fr))}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .26s,box-shadow .26s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card .thumb{position:relative;overflow:hidden;background:#dbe2ee}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tagpill{position:absolute;top:.7rem;left:.7rem;background:rgba(27,42,74,.86);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px}
+.live{position:absolute;top:.7rem;right:.7rem;background:var(--accent);color:#fff;font-size:.74rem;padding:.2rem .55rem;border-radius:999px;display:flex;align-items:center;gap:.3rem}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .body h3{margin:0;font-size:1.02rem}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;gap:.5rem}
+.card .desc{font-size:.86rem;color:var(--muted);margin:0}
+.card .acts{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.mini{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;padding:.34rem .78rem;font-size:.8rem;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;gap:.32rem}
+.mini:hover{border-color:var(--accent);color:var(--accent)}
+.mini.on{background:#fdeee9;border-color:var(--accent);color:var(--accent);font-weight:600}
+.empty{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.92rem}
+
+/* ---------- 栏目介绍双栏 ---------- */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.duo img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checks{list-style:none;padding:0;margin:1rem 0 0}
+.checks li{position:relative;padding-left:1.6rem;margin-bottom:.55rem;color:var(--muted);font-size:.93rem}
+.checks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+
+/* ---------- 剧目资讯 ---------- */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.2rem}
+.news-item{background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:.25s}
+.news-item:hover{border-left-color:var(--accent);transform:translateX(4px)}
+.news-item time{font-size:.78rem;color:var(--muted)}
+.news-item h3{font-size:1rem;margin:.3rem 0 .4rem}
+.news-item p{font-size:.87rem;color:var(--muted);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:900px;margin-inline:auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.qa button{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--text);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.qa button:hover{color:var(--ink)}
+.qa .plus{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#eef2f9;color:var(--ink);display:grid;place-items:center;font-size:1rem;transition:.25s}
+.qa[open] .plus{background:var(--accent);color:#fff;transform:rotate(45deg)}
+.qa .ans{padding:0 1.1rem 1rem;font-size:.9rem;color:var(--muted)}
+.qa[open] button{color:var(--ink)}
+
+/* ---------- 订阅 ---------- */
+.subscribe{background:linear-gradient(120deg,var(--ink),#3a2b3f);color:#eef2f9;border-radius:20px;padding:2.2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.subscribe h2{color:#fff}
+.subscribe p{color:#cbd4e6;margin:0}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{flex:1 1 200px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;padding:.72rem .9rem;font-size:.92rem}
+.sub-form input::placeholder{color:#a9b6cf}
+.sub-form input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.sub-note{font-size:.78rem;color:#a9b6cf;margin:.6rem 0 0}
+
+/* ---------- 页脚 ---------- */
+footer.site{background:#141d31;color:#9fadc6;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.42rem}
+footer.site a{color:#9fadc6}
+footer.site a:hover{color:var(--gold)}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1rem;text-align:center;font-size:.8rem;color:#7c8aa5}
+
+/* ---------- 悬浮控件 ---------- */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:99}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{position:fixed;right:18px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--ink);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--accent)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .subscribe{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex;margin-left:auto}
+  .nav{flex-wrap:wrap;gap:.6rem}
+  .nav ul{
+    display:none;flex-direction:column;width:100%;order:5;gap:.1rem;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem;margin-top:.4rem;box-shadow:var(--shadow)
+  }
+  .nav ul.open{display:flex}
+  .nav ul a{padding:.7rem .9rem;border-radius:8px}
+  .search{order:4;min-width:100%;margin-top:.4rem}
+  .duo{grid-template-columns:1fr}
+  .duo img{order:-1}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .subscribe{padding:1.6rem;border-radius:16px}
+  .topbar .wrap{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>看戏网 · 高清戏曲在线播放与直播 · 每日更新名家名段</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="看戏网首页">
+      <span class="mark" aria-hidden="true">戏</span>看戏网
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlist">
+      <span></span>
+    </button>
+    <ul id="navlist">
+      <li><a href="#hall" aria-current="true">热播剧场</a></li>
+      <li><a href="#live">直播台</a></li>
+      <li><a href="#journey">看戏指南</a></li>
+      <li><a href="#news">梨园资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#subscribe">订阅</a></li>
+    </ul>
+    <form class="search" id="searchForm" role="search" onsubmit="return false;">
+      <label for="q" class="skip">搜索剧目</label>
+      <input id="q" type="search" placeholder="搜索剧种、剧目、名家…" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>看戏网官网<em>在线观看</em>，好戏随时开场</h1>
+        <p class="lead">看戏网官网在线观看汇聚京剧、豫剧、越剧、黄梅戏、评剧、河北梆子等数十个剧种的经典全本与现代舞台作品，提供高清戏曲在线播放与实时戏曲直播。无需安装客户端，手机、平板、电脑打开即看，画质自适应，弱网环境也能流畅追戏。</p>
+        <div class="badges">
+          <span class="badge">全本高清 1080P</span>
+          <span class="badge">每日更新 30+ 剧目</span>
+          <span class="badge">名家名段精编</span>
+          <span class="badge">手机电脑通用</span>
+        </div>
+        <div class="cta">
+          <a class="btn btn-primary" href="#hall">进入热播剧场</a>
+          <a class="btn btn-ghost" href="#live">查看今日直播</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12,600+</b><span>在库剧目数量</span></div>
+          <div class="stat"><b>48</b><span>覆盖地方剧种</span></div>
+          <div class="stat"><b>26</b><span>每日直播场次</span></div>
+          <div class="stat"><b>99.2%</b><span>播放成功率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=70" alt="看戏网官网在线观看剧场内高清戏曲演出与舞台追光场景" loading="eager" width="900" height="675">
+        <figcaption class="hero-cap">看戏网官网在线观看 · 舞台实景拍摄高清片源，还原演员身段与唱腔细节</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 热播剧场 -->
+  <section id="hall" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hot Stage</span>
+        <h2>热播剧场：看戏网官网在线观看高清剧目</h2>
+        <p>以下剧目均可在看戏网官网在线观看，按剧种筛选即可快速定位。每部作品都标注了演出院团、时长与清晰度，点开后默认从第一折起播，支持倍速与断点续看。</p>
+      </div>
+
+      <div class="tags" id="tags" role="tablist" aria-label="按剧种筛选剧目">
+        <button class="tag active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tag" data-filter="京剧" role="tab" aria-selected="false">京剧</button>
+        <button class="tag" data-filter="豫剧" role="tab" aria-selected="false">豫剧</button>
+        <button class="tag" data-filter="越剧" role="tab" aria-selected="false">越剧</button>
+        <button class="tag" data-filter="黄梅戏" role="tab" aria-selected="false">黄梅戏</button>
+        <button class="tag" data-filter="评剧" role="tab" aria-selected="false">评剧</button>
+        <button class="tag" data-filter="昆曲" role="tab" aria-selected="false">昆曲</button>
+      </div>
+
+      <div class="grid" id="grid">
+        <article class="card" data-cat="京剧" data-title="贵妃醉酒 梅派全本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507924538820-ede94a04019d?auto=format&fit=crop&w=700&q=70" alt="京剧《贵妃醉酒》梅派全本在线观看舞台剧照" loading="lazy" width="700" height="438">
+            <span class="tagpill">京剧</span>
+          </div>
+          <div class="body">
+            <h3>贵妃醉酒 · 梅派全本</h3>
+            <p class="desc">梅派代表作完整版，收录卧鱼、衔杯等经典身段，唱腔与程式梳理清晰，适合初次接触京剧的观众入门。</p>
+            <div class="meta"><span>时长 96 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="1286" aria-pressed="false">♥ 点赞 <b>1286</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="豫剧" data-title="花木兰 常香玉唱腔精选">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="豫剧《花木兰》常派唱腔在线观看高清视频" loading="lazy" width="700" height="438">
+            <span class="tagpill">豫剧</span>
+          </div>
+          <div class="body">
+            <h3>花木兰 · 常派唱腔精选</h3>
+            <p class="desc">从“刘大哥讲话理太偏”到“征途上”，常派刚健明快的唱腔特点一览无余，河南方言韵味十足。</p>
+            <div class="meta"><span>时长 82 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="947" aria-pressed="false">♥ 点赞 <b>947</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="越剧" data-title="梁山伯与祝英台 尹派全剧">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=700&q=70" alt="越剧《梁山伯与祝英台》尹派全剧在线播放舞台画面" loading="lazy" width="700" height="438">
+            <span class="tagpill">越剧</span>
+          </div>
+          <div class="body">
+            <h3>梁山伯与祝英台 · 尹派</h3>
+            <p class="desc">十八相送、楼台会两折为全剧精华，水袖与扇子功特写镜头较多，适合细品越剧柔婉风格。</p>
+            <div class="meta"><span>时长 118 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="1104" aria-pressed="false">♥ 点赞 <b>1104</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="黄梅戏" data-title="天仙配 严凤英原版复排">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="黄梅戏《天仙配》复排版在线观看高清片源" loading="lazy" width="700" height="438">
+            <span class="tagpill">黄梅戏</span>
+          </div>
+          <div class="body">
+            <h3>天仙配 · 原版复排</h3>
+            <p class="desc">树上的鸟儿成双对经典唱段完整保留，复排版重新整理灯光舞美，人物情绪层次更饱满。</p>
+            <div class="meta"><span>时长 104 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="1533" aria-pressed="false">♥ 点赞 <b>1533</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="评剧" data-title="花为媒 新凤霞流派">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=700&q=70" alt="评剧《花为媒》新派唱腔在线观看舞台演出" loading="lazy" width="700" height="438">
+            <span class="tagpill">评剧</span>
+          </div>
+          <div class="body">
+            <h3>花为媒 · 新派经典</h3>
+            <p class="desc">报花名一段堪称北方地方戏的唱功范本，吐字清晰、节奏明快，是看戏网官网在线观看的热门常青剧目。</p>
+            <div class="meta"><span>时长 90 分钟</span><span>720P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="688" aria-pressed="false">♥ 点赞 <b>688</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="昆曲" data-title="牡丹亭 游园惊梦">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1460723237483-7a6dc9d0b212?auto=format&fit=crop&w=700&q=70" alt="昆曲《牡丹亭》游园惊梦在线观看高清全折" loading="lazy" width="700" height="438">
+            <span class="tagpill">昆曲</span>
+          </div>
+          <div class="body">
+            <h3>牡丹亭 · 游园惊梦</h3>
+            <p class="desc">水磨腔细腻婉转，皂罗袍唱段配以工尺谱字幕，帮助观众跟上唱词节奏，适合曲友反复研听。</p>
+            <div class="meta"><span>时长 74 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="812" aria-pressed="false">♥ 点赞 <b>812</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="京剧" data-title="锁麟囊 程派全本">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=70" alt="京剧《锁麟囊》程派全本在线观看舞台剧照" loading="lazy" width="700" height="438">
+            <span class="tagpill">京剧</span>
+          </div>
+          <div class="body">
+            <h3>锁麟囊 · 程派全本</h3>
+            <p class="desc">春秋亭外风雨暴一段的西皮流水脍炙人口，程派幽咽婉转的嗓音特色在高清收音下更为突出。</p>
+            <div class="meta"><span>时长 126 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="976" aria-pressed="false">♥ 点赞 <b>976</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="越剧" data-title="红楼梦 徐王版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?auto=format&fit=crop&w=700&q=70" alt="越剧《红楼梦》徐王版在线播放全场高清" loading="lazy" width="700" height="438">
+            <span class="tagpill">越剧</span>
+          </div>
+          <div class="body">
+            <h3>红楼梦 · 徐王版</h3>
+            <p class="desc">葬花、焚稿两场情绪浓烈，舞台调动克制，长镜头保留完整唱段，是越剧迷反复回看的作品。</p>
+            <div class="meta"><span>时长 138 分钟</span><span>1080P</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="1402" aria-pressed="false">♥ 点赞 <b>1402</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="empty">没有匹配到相关剧目，换个关键词试试，例如“贵妃”“木兰”“昆曲”。</p>
+    </div>
+  </section>
+
+  <!-- 直播台 -->
+  <section id="live" class="bg-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Live Stage</span>
+        <h2>直播台：正在进行的戏曲直播场次</h2>
+        <p>看戏网官网在线观看的直播板块按院团日常排期同步，开播前 15 分钟推送提醒，回放自动归档到热播剧场，错过也可补看。</p>
+      </div>
+      <div class="grid">
+        <article class="card" data-cat="京剧" data-title="京津京剧院 折子戏连台 直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=700&q=70" alt="京津京剧院折子戏连台现场直播画面" loading="lazy" width="700" height="438">
+            <span class="live">直播中</span>
+          </div>
+          <div class="body">
+            <h3>京津京剧院 · 折子戏连台</h3>
+            <p class="desc">《三岔口》《拾玉镯》《闹天宫》三折连演，武戏身段密集，镜头切换紧跟身法，手机横屏观看体验最佳。</p>
+            <div class="meta"><span>19:30 开锣</span><span>机位 4</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="564" aria-pressed="false">♥ 点赞 <b>564</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="豫剧" data-title="中原戏曲周 名家清唱会 直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=70" alt="中原戏曲周名家清唱会直播现场" loading="lazy" width="700" height="438">
+            <span class="live">直播中</span>
+          </div>
+          <div class="body">
+            <h3>中原戏曲周 · 名家清唱会</h3>
+            <p class="desc">常派、马派、崔派唱段依次登场，主持人在幕间穿插讲述流派源流，适合边听边学唱腔。</p>
+            <div class="meta"><span>20:00 开播</span><span>机位 3</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="431" aria-pressed="false">♥ 点赞 <b>431</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="黄梅戏" data-title="乡音舞台 黄梅戏专场 直播">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=700&q=70" alt="乡音舞台黄梅戏专场直播舞台灯光" loading="lazy" width="700" height="438">
+            <span class="live">直播中</span>
+          </div>
+          <div class="body">
+            <h3>乡音舞台 · 黄梅戏专场</h3>
+            <p class="desc">以生活化小戏为主，唱词通俗易懂，弹幕里的观众常互相补全唱段，气氛轻松友善。</p>
+            <div class="meta"><span>20:30 开播</span><span>机位 3</span></div>
+            <div class="acts">
+              <button class="mini like" data-count="398" aria-pressed="false">♥ 点赞 <b>398</b></button>
+              <button class="mini fav" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 看戏指南 -->
+  <section id="journey" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>看戏指南：从入门到看懂一场全本戏</h2>
+        <p>很多观众第一次打开看戏网官网在线观看时，最常问“从哪一部开始”。这里给出一条循序渐进的观剧路径，把剧种、行当、唱腔和剧目四件事讲清楚。</p>
+      </div>
+      <div class="duo">
+        <div>
+          <h3>第一步：先定剧种，再选剧目</h3>
+          <p>京剧重程式与唱念做打，故事性强、名段密集，适合作为第一部；豫剧高亢热烈，河南及周边观众接受度最高；越剧柔美细腻，以才子佳人戏见长；黄梅戏旋律流畅、方言门槛低，外地观众容易听清；昆曲讲究水磨腔与身段细节，建议搭配字幕慢慢品。看戏网官网在线观看的剧目页都标有剧种标签，先看标签再点开，能少走很多弯路。</p>
+          <h3>第二步：认识几个核心行当</h3>
+          <p>生、旦、净、丑是传统戏曲的四大行当。生为男性正面角色，又分老生、小生、武生；旦为女性角色，分青衣、花旦、刀马旦、老旦；净俗称花脸，以脸谱和洪亮嗓音区分人物性格；丑则负责诙谐与插科打诨。知道了行当，再看舞台上的脸谱、翎子和水袖，就能读出角色的身份与情绪。</p>
+          <ul class="checks">
+            <li>观看前确认清晰度与倍速开关，慢速回放更适合学习唱段</li>
+            <li>建议佩戴耳机，戏曲唱腔的中高频细节在耳机下更清晰</li>
+            <li>全本戏一般分为四到六折，可先看中间折子再回补前情</li>
+            <li>遇到不熟悉的唱词，打开字幕并善用暂停键逐句对照</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="戏迷在屏幕前观看看戏网官网在线观看剧目并做唱腔笔记" loading="lazy" width="800" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- 梨园资讯 -->
+  <section id="news" class="bg-tint">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2>梨园资讯：近期演出动态与上架记录</h2>
+        <p>看戏网官网在线观看的片库每周整理一次，以下为近期的上架、修复与专题更新动态，帮助戏迷了解最新可看内容。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>《锁麟囊》老片修复版上线</h3>
+          <p>原始录像经过逐帧降噪与色彩校正，暗部层次明显改善，长段西皮流水中的气口与收音细节更易辨认，适合对照学习程派发声。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>越剧专题“江南水袖”正式上线</h3>
+          <p>专题收录十二部越剧经典，按流派分为尹派、王派、徐派三组，并补充了演员身段解析短片，方便系统比较各派唱腔差异。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>周末直播排期增加至每日二十六场</h3>
+          <p>为回应戏迷“晚间同时段多场想看”的需求，直播台调整了院团排期，把武戏连台与名家清唱会错峰安排，减少撞车。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-24">2026年11月24日</time>
+          <h3>黄梅戏小型记录片上线</h3>
+          <p>记录民间班社日常排演的短片上线看戏网官网在线观看，镜头跟随乐队与演员完整走一次排练流程，呈现一台小戏的诞生过程。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>移动端播放稳定性优化</h3>
+          <p>弱网环境下自动降低码率的策略重新调整，地铁与农村地区的加载等待时间明显缩短，卡顿次数下降，观看更连贯。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>昆曲字幕工程完成第二批校对</h3>
+          <p>第二批约三百七十个唱段完成工尺谱与唱词对照校对，生僻字补充注音，初学观众不必再频繁暂停查字。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>关于看戏网官网在线观看的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary style="list-style:none"><button type="button" aria-expanded="true">看戏网官网在线观看需要注册或下载客户端吗？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="ans">不需要。浏览器打开本站直接进入剧目页即可播放，手机、平板与电脑通用。注册仅用于跨设备同步观看进度、收藏夹与直播提醒，不注册也不影响正常观看。页面已做移动端适配，无需安装任何 App。</div>
+        </details>
+        <details class="qa">
+          <summary style="list-style:none"><button type="button" aria-expanded="false">为什么某些剧目只有标清画质？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="ans">部分老录像的母带分辨率本身有限，强行拉高码率只会让画面更糊。这类片子我们保留原始比例并做降噪处理，片库中以修复版标记，后续有更好片源会替换并公告。</div>
+        </details>
+        <details class="qa">
+          <summary style="list-style:none"><button type="button" aria-expanded="false">直播结束后还能回看吗？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="ans">可以。直播结束后十五分钟内自动生成回放，归档在热播剧场的对应栏目下，同时保留弹幕票选出的精彩片段时间点，点击即可跳到该折。</div>
+        </details>
+        <details class="qa">
+          <summary style="list-style:none"><button type="button" aria-expanded="false">想看的剧目没有收录怎么办？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="ans">在剧目标题处复制链接并提交给我们，我们会评估版权与片源情况。若片源可获得，通常会安排在本周或下周的上架批次中，并在梨园资讯里公布。</div>
+        </details>
+        <details class="qa">
+          <summary style="list-style:none"><button type="button" aria-expanded="false">播放卡顿时如何调整？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="ans">画面右下角可手动切换清晰度，建议选择“自动”，播放器会依据当前带宽动态调整。若仍卡顿，可尝试切换网络、关闭其他占用带宽的应用，或稍等几十秒让缓冲完成再继续。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅每周新戏提醒</h2>
+          <p>留下邮箱，每周五推送一次更新清单：本周新上架剧目、周末直播排期与修复片源公告。只发与看戏网官网在线观看相关的内容，可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <p class="sub-note" id="subNote">我们不会向第三方共享你的邮箱信息。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于看戏网</h4>
+        <p>看戏网官网在线观看是一个面向戏迷的戏曲在线播放平台，收录京剧、豫剧、越剧、黄梅戏、评剧、昆曲等剧种的高清全本与折子戏，并同步部分院团的日常演出直播，让传统戏曲在任何屏幕上都能被看见。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#hall">热播剧场</a></li>
+          <li><a href="#live">直播台</a></li>
+          <li><a href="#journey">看戏指南</a></li>
+          <li><a href="#news">梨园资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门剧种</h4>
+        <ul>
+          <li><a href="#hall">京剧在线播放</a></li>
+          <li><a href="#hall">豫剧高清全本</a></li>
+          <li><a href="#hall">越剧经典折子</a></li>
+          <li><a href="#hall">黄梅戏在线观看</a></li>
+          <li><a href="#hall">昆曲水磨腔专场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li>建议横屏观看武戏与身段</li>
+          <li>弱网环境请选择自动清晰度</li>
+          <li>支持断点续看与倍速播放</li>
+          <li>直播回放自动归档</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 看戏网 · 戏曲在线播放与直播平台　页面内容更新时间：2026年12月3日</p>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.kanxiwang.example/#website",
+      "url": "https://www.kanxiwang.example/",
+      "name": "看戏网",
+      "description": "看戏网官网在线观看，高清戏曲在线播放与直播平台",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.kanxiwang.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.kanxiwang.example/#org",
+      "name": "看戏网",
+      "url": "https://www.kanxiwang.example/",
+      "description": "汇集京剧、豫剧、越剧、黄梅戏等高清戏曲剧目的在线播放与直播平台"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "看戏网官网在线观看需要注册或下载客户端吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "不需要。浏览器打开本站直接进入剧目页即可播放，手机、平板与电脑通用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "直播结束后还能回看吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以。直播结束后十五分钟内自动生成回放，归档在热播剧场对应栏目下。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var navlist=document.getElementById('navlist');
+  burger.addEventListener('click',function(){
+    var open=navlist.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navlist.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navlist.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      var links=navlist.querySelectorAll('a');
+      links.forEach(function(a){a.removeAttribute('aria-current');});
+      e.target.setAttribute('aria-current','true');
+    }
+  });
+
+  /* 剧种标签筛选 */
+  var tags=document.getElementById('tags');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#grid .card'));
+  var empty=document.getElementById('empty');
+  function applyFilter(cat){
+    var shown=0;
+    cards.forEach(function(card){
+      var ok=(cat==='all'||card.getAttribute('data-cat')===cat);
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  tags.addEventListener('click',function(e){
+    if(e.target.classList.contains('tag')){
+      tags.querySelectorAll('.tag').forEach(function(t){
+        t.classList.remove('active');t.setAttribute('aria-selected','false');
+      });
+      e.target.classList.add('active');
+      e.target.setAttribute('aria-selected','true');
+      applyFilter(e.target.getAttribute('data-filter'));
+    }
+  });
+
+  /* 搜索过滤 */
+  var q=document.getElementById('q');
+  var searchForm=document.getElementById('searchForm');
+  function doSearch(){
+    var kw=q.value.trim().toLowerCase();
+    if(!kw){ applyFilter('all'); return; }
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.getAttribute('data-title')+' '+card.getAttribute('data-cat')+' '+(card.querySelector('.desc')?card.querySelector('.desc').textContent:'')).toLowerCase();
+      var ok=text.indexOf(kw)>-1;
+      card.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    empty.style.display=shown?'none':'block';
+    empty.textContent=shown?'':'没有找到与“'+kw+'”相关的剧目，试试“京剧”“木兰”“昆曲”。';
+    if(shown) toast('已筛选出 '+shown+' 部与“'+kw+'”相关的剧目');
+  }
+  searchForm.addEventListener('submit',doSearch);
+  q.addEventListener('input',function(){ if(q.value.trim()==='') doSearch(); });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var on=like.getAttribute('aria-pressed')==='true';
+      var num=parseInt(like.getAttribute('data-count'),10);
+      num=on?num-1:num+1;
+      like.setAttribute('data-count',num);
+      like.querySelector('b').textContent=num;
+      like.setAttribute('aria-pressed',on?'false':'true');
+      like.classList.toggle('on',!on);
+      toast(on?'已取消点赞':'感谢点赞，推荐已记录');
+      return;
+    }
+    var fav=e.target.closest('.fav');
+    if(fav){
+      var favOn=fav.getAttribute('aria-pressed')==='true';
+      fav.setAttribute('aria-pressed',favOn?'false':'true');
+      fav.classList.toggle('on',!favOn);
+      fav.textContent=favOn?'☆ 收藏':'★ 已收藏';
+      toast(favOn?'已取消收藏':'已加入收藏夹，可在个人中心同步');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var details=btn.closest('details');
+      var open=details.hasAttribute('open');
+      if(open){details.removeAttribute('open');}else{details.setAttribute('open','');}
+      btn.setAttribute('aria-expanded',open?'false':'true');
+    });
+  });
+
+  /* 订阅 */
+  var subForm=document.getElementById('subForm');
+  var email=document.getElementById('email');
+  var subNote=document.getElementById('subNote');
+  subForm.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subNote.textContent='邮箱格式不正确，请检查后重新输入。';
+      subNote.style.color='#ffb4a2';
+      email.focus();
+      return;
+    }
+    subNote.textContent='订阅成功，每周五将把新戏提醒发送到 '+v+'。';
+    subNote.style.color='#bfe0c2';
+    email.value='';
+    toast('订阅成功，感谢关注看戏网');
+  });
+
+  /* 回到顶部 */
+  var totop=document.getElementById('totop');
+  window.addEventListener('scroll',function(){
+    totop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  totop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
