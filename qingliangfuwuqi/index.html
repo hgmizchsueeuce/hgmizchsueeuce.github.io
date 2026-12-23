@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>轻量服务器新人专区_新手云服务器选购指南_轻量服务器入门配置</title>
+<meta name="description" content="轻量服务器新人专区，提供轻量服务器入门选购指南、新手配置推荐、优惠与真实评测，帮你用最低成本快速上线网站与应用。">
+<meta name="keywords" content="轻量服务器新人专区,轻量服务器,新手云服务器,轻量服务器选购,轻量服务器配置,云服务器入门">
+<meta name="author" content="轻量服务器新人专区">
+<meta property="og:title" content="轻量服务器新人专区_新手云服务器选购指南">
+<meta property="og:description" content="轻量服务器新人专区，新手也能快速上手的云服务器选购与配置指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/qingliang-xinren">
+<style>
+:root{
+  --brand:#2f6bff;
+  --brand-dark:#1b46b8;
+  --brand-soft:#eaf1ff;
+  --accent:#ff7a45;
+  --accent-soft:#fff1ea;
+  --ink:#14213d;
+  --ink-2:#3d4a66;
+  --muted:#6b7891;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(20,33,61,.08);
+  --shadow-hover:0 18px 44px rgba(20,33,61,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink)}
+.logo:hover{text-decoration:none}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;
+  background:linear-gradient(135deg,var(--brand),#5b8cff);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,107,255,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-cta{
+  background:var(--accent) !important;color:#fff !important;
+  box-shadow:0 6px 18px rgba(255,122,69,.35);
+}
+.nav-cta:hover{background:#ff6a2b !important}
+.menu-btn{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.menu-btn span{display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:.25s}
+.menu-btn span::before,.menu-btn span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:.25s;
+}
+.menu-btn span::before{top:-6px}
+.menu-btn span::after{top:6px}
+.menu-btn[aria-expanded="true"] span{background:transparent}
+.menu-btn[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 80% -10%,#dfe9ff 0%,transparent 60%),
+             radial-gradient(900px 420px at 5% 10%,#ffeadf 0%,transparent 55%),
+             #ffffff;
+  padding:4.2rem 0 3.4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  padding:.34rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  letter-spacing:.4px;
+}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand)}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.24;margin:.9rem 0 .8rem;letter-spacing:-.5px}
+h1 .hl{color:var(--brand);position:relative;white-space:nowrap}
+h1 .hl::after{
+  content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;
+  background:rgba(255,122,69,.22);z-index:-1;border-radius:4px;
+}
+.lead{font-size:1.05rem;color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.82rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,107,255,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:24px;
+  box-shadow:var(--shadow);overflow:hidden;transform:rotate(.6deg);
+}
+.hero-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{padding:1.1rem 1.3rem 1.4rem}
+.hero-card .cap h2{font-size:1rem;margin:0 0 .3rem}
+.hero-card .cap p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* section basics */
+section{padding:4.4rem 0}
+.sec-head{max-width:64ch;margin-bottom:2.4rem}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:1.5px;text-transform:uppercase}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.32;margin:.4rem 0 .7rem}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* filter bar */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.8rem}
+.search-box{position:relative;flex:1 1 260px;max-width:360px}
+.search-box input{
+  width:100%;padding:.72rem 1rem .72rem 2.6rem;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,107,255,.12);outline:none}
+.search-box::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  font-size:1.15rem;color:var(--muted);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.48rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.18s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--muted);text-align:center}
+.empty-note.show{display:block}
+
+/* plan cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;overflow:hidden;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c7d6ff}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(20,33,61,.82);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.28rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:var(--accent)}
+.card .body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card .body p{color:var(--muted);font-size:.92rem;margin:.2rem 0 .9rem;flex:1}
+.specs{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.45rem}
+.specs li{background:var(--brand-soft);color:var(--brand-dark);font-size:.78rem;font-weight:600;padding:.22rem .6rem;border-radius:8px}
+.price{font-size:1.35rem;font-weight:800;color:var(--ink);margin-bottom:.9rem}
+.price small{font-size:.8rem;color:var(--muted);font-weight:500}
+.card-actions{display:flex;gap:.55rem;align-items:center}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;
+  padding:.48rem .7rem;font-size:.85rem;font-weight:700;color:var(--ink-2);font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:.18s;flex:1;justify-content:center;
+}
+.act-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d94f14}
+.act-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.act-btn .num{font-variant-numeric:tabular-nums}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  position:relative;transition:.22s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d6ff}
+.step .no{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#6f97ff);color:#fff;font-weight:800;margin-bottom:.9rem;
+  box-shadow:0 8px 18px rgba(47,107,255,.28);
+}
+.step p{color:var(--muted);font-size:.92rem;margin:.3rem 0 0}
+
+/* compare table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.9rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:800;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfdff}
+td strong{color:var(--ink)}
+
+/* split content */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h3{margin-top:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;font-size:.84rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.1rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details[open]{border-color:#c3d4ff;box-shadow:0 8px 22px rgba(47,107,255,.1)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 1.1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);font-weight:700;line-height:1;
+  transition:transform .2s;flex-shrink:0;
+}
+details[open] summary::after{transform:rotate(45deg)}
+details .ans{padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.93rem}
+
+/* news list */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:center;transition:.22s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c7d6ff}
+.news-item img{width:96px;height:76px;object-fit:cover;border-radius:12px}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700}
+.news-item h3{font-size:1rem;margin:.15rem 0 .3rem}
+.news-item p{font-size:.86rem;color:var(--muted);margin:0}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand) 0%,#3f7bff 55%,#6a5bff 100%);
+  color:#fff;border-radius:26px;padding:2.8rem 2.2rem;text-align:center;
+  box-shadow:0 24px 50px rgba(47,107,255,.28);position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:rgba(255,255,255,.12);right:-90px;top:-120px;
+}
+.cta-band h2{color:#fff;position:relative;z-index:1}
+.cta-band p{color:rgba(255,255,255,.88);max-width:58ch;margin:0 auto 1.5rem;position:relative;z-index:1}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.16);position:relative;z-index:1}
+.cta-band .btn-primary:hover{background:#eef4ff}
+.cta-band .btn-ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff;position:relative;z-index:1}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff;color:#fff}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+
+/* footer */
+footer.site{background:#101a33;color:#aab6cd;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#aab6cd;font-size:.9rem}
+footer.site a:hover{color:#fff}
+.foot-brand .logo{color:#fff}
+.foot-brand p{font-size:.9rem;max-width:34ch;margin:.8rem 0 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;font-size:.84rem;
+}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.72rem 1.3rem;border-radius:12px;font-size:.9rem;
+  box-shadow:var(--shadow-hover);transition:transform .3s;z-index:999;pointer-events:none;
+}
+#toast.show{transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:48px;height:48px;border-radius:14px;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 12px 26px rgba(47,107,255,.35);opacity:0;transform:translateY(14px);
+  transition:.28s;z-index:90;
+}
+#topBtn.show{opacity:1;transform:translateY(0)}
+#topBtn:hover{background:var(--brand-dark)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-card{transform:none;max-width:520px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:3.2rem 0}
+  .nav-btn{margin-left:auto}
+  .menu-btn{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.8rem 4vw 1.1rem;
+    box-shadow:0 14px 30px rgba(20,33,61,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.78rem .9rem;font-size:1rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+  .grid-3,.news{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .cta-band{padding:2.2rem 1.3rem;border-radius:20px}
+  .news-item{grid-template-columns:76px 1fr;gap:.8rem}
+  .news-item img{width:76px;height:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"轻量服务器新人专区",
+  "url":"https://example.com/qingliang-xinren",
+  "description":"轻量服务器新人专区，提供轻量服务器入门选购指南、新手配置推荐、优惠与真实评测。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"轻量服务器新人专区",
+    "description":"专注为新用户提供轻量服务器入门指导与配置建议的品牌站点。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/qingliang-xinren?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="轻量服务器新人专区 首页">
+      <span class="mark" aria-hidden="true">轻</span>
+      <span>轻量服务器新人专区</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#plans">新人套餐</a></li>
+      <li><a href="#guide">入门指南</a></li>
+      <li><a href="#compare">配置对比</a></li>
+      <li><a href="#scenes">适用场景</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a class="nav-cta" href="#join">领取新人方案</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量服务器新人专区 · 第一次上云就选对</span>
+        <h1>轻量服务器新人专区，帮你<span class="hl">零门槛</span>上线第一个网站</h1>
+        <p class="lead">第一次接触云服务器，最怕配置看不懂、价格看不明白、买完不会用。轻量服务器新人专区把复杂的参数翻译成新手能懂的语言，从预算、系统、带宽到备份策略，一步一步给出可落地的建议，让轻量服务器真正成为个人与小微团队的高性价比起点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看新人套餐</a>
+          <a class="btn btn-ghost" href="#guide">阅读入门指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2C2G</strong><span>新手起步推荐配置</span></div>
+          <div><strong>3M</strong><span>常见入门带宽规格</span></div>
+          <div><strong>5 分钟</strong><span>从下单到部署上线</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="轻量服务器机房与网络节点示意，代表新手云服务器的稳定运行环境" loading="lazy" width="900" height="620">
+        <figcaption class="cap">
+          <h2>轻量服务器新人专区精选</h2>
+          <p>真实可用、价格透明、适合新手上手的轻量服务器方案与使用心得。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">新人套餐</span>
+        <h2>轻量服务器新人专区推荐的入门配置</h2>
+        <p>下面三档是轻量服务器新人专区根据大量新手使用反馈整理出的常见起点，覆盖个人博客、小型商城和接口服务等典型需求。金额仅作预算参考，配置可按实际项目弹性调整。</p>
+      </div>
+
+      <div class="tools reveal">
+        <div class="search-box">
+          <label for="planSearch" class="sr-only" style="position:absolute;left:-9999px">搜索轻量服务器套餐</label>
+          <input id="planSearch" type="search" placeholder="搜索套餐，如：博客 / 商城 / 接口" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按类别筛选轻量服务器套餐">
+          <button class="tag-btn" data-tag="all" aria-pressed="true" type="button">全部</button>
+          <button class="tag-btn" data-tag="blog" aria-pressed="false" type="button">博客站点</button>
+          <button class="tag-btn" data-tag="shop" aria-pressed="false" type="button">小型商城</button>
+          <button class="tag-btn" data-tag="api" aria-pressed="false" type="button">接口服务</button>
+        </div>
+      </div>
+
+      <div class="grid-3" id="planGrid">
+        <article class="card reveal" data-tags="blog api" data-keywords="博客 wordpress 起步 2核2g 入门">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="个人博客写作场景，对应轻量服务器新人专区推荐的博客入门配置" loading="lazy" width="700" height="440">
+            <span class="badge hot">新人热门</span>
+          </div>
+          <div class="body">
+            <h3>入门轻量服务器：2核2G</h3>
+            <p>最稳妥的轻量服务器新手配置，够用、够稳、不浪费。适合个人博客、文档站、轻量接口服务，系统可选主流 Linux 镜像，下单后即可通过控制台一键初始化。</p>
+            <ul class="specs">
+              <li>2 核 CPU</li><li>2G 内存</li><li>3M 带宽</li><li>40G 云盘</li>
+            </ul>
+            <div class="price">约 ¥28 <small>/ 月起（新人参考价）</small></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-base="128" type="button">♥ 点赞 <span class="num">128</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="shop blog" data-keywords="商城 建站 2核4g 电商 轻量服务器">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=700&q=70" alt="小型电商商城页面展示，对应轻量服务器新人专区推荐的小型商城配置" loading="lazy" width="700" height="440">
+            <span class="badge">建站推荐</span>
+          </div>
+          <div class="body">
+            <h3>建店轻量服务器：2核4G</h3>
+            <p>内存翻倍后，轻量服务器可同时承载数据库、缓存与前端服务，适合小型商城、内容站点和需要加装面板的新手用户，访问高峰时也更有余量。</p>
+            <ul class="specs">
+              <li>2 核 CPU</li><li>4G 内存</li><li>5M 带宽</li><li>60G 云盘</li>
+            </ul>
+            <div class="price">约 ¥58 <small>/ 月起（新人参考价）</small></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-base="96" type="button">♥ 点赞 <span class="num">96</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="api shop" data-keywords="接口 服务 容器 4核8g 轻量服务器">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=70" alt="服务器机房机柜场景，对应轻量服务器新人专区推荐的接口服务配置" loading="lazy" width="700" height="440">
+            <span class="badge">进阶之选</span>
+          </div>
+          <div class="body">
+            <h3>服务型轻量服务器：4核8G</h3>
+            <p>面向接口服务、容器编排与小程序后端，适合已经跑通产品的开发者。多核多线程让并发处理更从容，配合快照与定时备份可显著降低运维压力。</p>
+            <ul class="specs">
+              <li>4 核 CPU</li><li>8G 内存</li><li>8M 带宽</li><li>100G 云盘</li>
+            </ul>
+            <div class="price">约 ¥128 <small>/ 月起（新人参考价）</small></div>
+            <div class="card-actions">
+              <button class="act-btn like-btn" data-base="74" type="button">♥ 点赞 <span class="num">74</span></button>
+              <button class="act-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的轻量服务器套餐，试试换个关键词，比如“博客”或“接口”。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">入门指南</span>
+        <h2>轻量服务器新人专区：四步完成上手</h2>
+        <p>很多新手对轻量服务器的印象是“打开就懵”，其实只要顺着四个步骤走，第一次上云并不复杂。以下流程按新手真实操作顺序整理，可直接照做。</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="no">1</div>
+          <h3>明确用途与预算</h3>
+          <p>先写下你要跑的东西：博客、商城、接口还是自建工具。用途决定内存与带宽，预算决定配置档位。轻量服务器新人专区建议新手从 2 核 2G 起步，够用再升配，避免一次买大。</p>
+        </div>
+        <div class="step reveal">
+          <div class="no">2</div>
+          <h3>选择系统与镜像</h3>
+          <p>不熟悉命令行时，直接选带可视化面板的应用镜像更省事；熟悉技术的用户可选纯净系统镜像，自行安装运行环境。镜像一旦选定，后续迁移成本更高，下单前要确认清楚。</p>
+        </div>
+        <div class="step reveal">
+          <div class="no">3</div>
+          <h3>安全加固</h3>
+          <p>首日必做三件事：修改默认远程端口、禁用密码改用密钥登录、开启防火墙只放行必要端口。轻量服务器的安全规则配置通常比传统云主机简单，新人也要坚持做完。</p>
+        </div>
+        <div class="step reveal">
+          <div class="no">4</div>
+          <h3>备份与监控</h3>
+          <p>设置每周自动快照，开启基础监控告警。轻量服务器一旦出现误删或异常，有快照就能快速回滚。把备份当成常规操作，是所有新手迈向稳定的关键一步。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">配置对比</span>
+        <h2>轻量服务器新人专区横向参数对照</h2>
+        <p>同样叫轻量服务器，不同档位的差别主要体现在内存、带宽与存储上。把参数并排看清，再结合自己的访问量和项目类型，能避免“买小了卡、买大了闲”的常见问题。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption style="position:absolute;left:-9999px">轻量服务器新人专区三档入门配置对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">项目</th>
+              <th scope="col">入门档 2核2G</th>
+              <th scope="col">建站档 2核4G</th>
+              <th scope="col">服务档 4核8G</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>适合人群</strong></td><td>首次上云的个人用户</td><td>小型站点与商城运营者</td><td>有接口与容器需求的新手开发者</td></tr>
+            <tr><td><strong>推荐用途</strong></td><td>博客、文档站、静态站</td><td>商城、内容管理、带面板环境</td><td>接口服务、小程序后端、容器应用</td></tr>
+            <tr><td><strong>并发承载</strong></td><td>低并发，日访问数千页</td><td>中等并发，日访问万级页</td><td>较高并发，多服务并行</td></tr>
+            <tr><td><strong>带宽建议</strong></td><td>3M 起步</td><td>5M 更从容</td><td>8M 以上</td></tr>
+            <tr><td><strong>运维难度</strong></td><td>低，一键部署即可</td><td>中，需维护数据库与缓存</td><td>中高，建议配合监控与告警</td></tr>
+            <tr><td><strong>升级空间</strong></td><td>可平滑升配内存</td><td>可扩展存储与带宽</td><td>可继续升配或拆分服务</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="scenes">
+    <div class="wrap split">
+      <div class="reveal">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=70" alt="工程师在笔记本电脑上配置轻量服务器运行环境" loading="lazy" width="900" height="600">
+      </div>
+      <div class="reveal">
+        <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:1.5px">适用场景</span>
+        <h2>轻量服务器新人专区覆盖的常见用途</h2>
+        <p>轻量服务器的定位是“简单、够用、省心”，特别适合刚起步的项目。下面这些场景，是新人提问最多、也最容易跑通的方向。</p>
+        <h3>个人博客与作品集</h3>
+        <p>流量不大、内容以图文为主，一台 2 核 2G 的轻量服务器就足以长期稳定运行。搭配静态缓存与 CDN，打开速度会有明显提升，维护成本也很低。</p>
+        <h3>小型商城与内容站</h3>
+        <p>需要数据库、缓存和后台管理等组件，建议选择 2 核 4G 起步。轻量服务器的固定带宽与流量套餐直观易懂，新手更容易估算月度成本。</p>
+        <h3>接口服务与自动化任务</h3>
+        <p>定时脚本、消息推送、数据采集等任务型项目，对 CPU 与内存的要求高于带宽。选择 4 核 8G 的轻量服务器可以同时运行多个服务，减少频繁切换机器的麻烦。</p>
+        <div class="chips">
+          <span>个人博客</span><span>文档站</span><span>小型商城</span><span>接口服务</span><span>定时任务</span><span>测试环境</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">新人资讯</span>
+        <h2>轻量服务器新人专区近期动态</h2>
+        <p>围绕轻量服务器选购、配置与运维的最新观察，帮助新手在动手之前少走弯路。</p>
+      </div>
+      <div class="news">
+        <article class="news-item reveal">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=300&q=70" alt="新手在选择轻量服务器套餐时查看配置参数" loading="lazy" width="300" height="230">
+          <div>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>轻量服务器新人专区：入门配置怎么选不后悔</h3>
+            <p>对比 2 核 2G 与 2 核 4G 的真实差别，给出按用途选配的简明结论。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=300&q=70" alt="轻量服务器安全加固与防火墙规则设置" loading="lazy" width="300" height="230">
+          <div>
+            <time datetime="2026-11-19">2026-11-19</time>
+            <h3>新手必做的五项轻量服务器安全设置</h3>
+            <p>从端口到密钥登录，用最少步骤把轻量服务器的第一道防线补牢。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=300&q=70" alt="轻量服务器带宽与流量使用情况监控" loading="lazy" width="300" height="230">
+          <div>
+            <time datetime="2026-11-06">2026-11-06</time>
+            <h3>带宽与流量：新人最容易忽略的计费细节</h3>
+            <p>解释固定带宽与流量包的区别，并给出轻量服务器项目的估算方法。</p>
+          </div>
+        </article>
+        <article class="news-item reveal">
+          <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=300&q=70" alt="使用快照备份轻量服务器数据" loading="lazy" width="300" height="230">
+          <div>
+            <time datetime="2026-10-22">2026-10-22</time>
+            <h3>快照与备份：轻量服务器最省钱的保险</h3>
+            <p>新手也能配好的自动快照策略，以及误操作后快速回滚的操作要点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">常见问题</span>
+        <h2>轻量服务器新人专区高频疑问解答</h2>
+        <p>把新人在选型与使用中最常问的问题集中起来，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>轻量服务器和普通云服务器有什么区别？</summary>
+          <div class="ans">轻量服务器把常见的计算、存储、网络和流量打包成直观套餐，价格和配置一目了然，管理界面也更简化，适合个人和小型项目快速上线。普通云服务器灵活性更高、可自由组合网络与安全能力，但配置与计费维度更多，新人学习成本相对更高。</div>
+        </details>
+        <details class="reveal">
+          <summary>第一次买轻量服务器，选 2 核 2G 够用吗？</summary>
+          <div class="ans">如果是个人博客、静态站点或简单接口，2 核 2G 完全够用，配合缓存与 CDN 可以获得很好的访问体验。如果需要在同一台轻量服务器上运行数据库、缓存和带面板的后台，建议直接选 2 核 4G，避免后续频繁升配。</div>
+        </details>
+        <details class="reveal">
+          <summary>不熟悉命令行，也能用轻量服务器吗？</summary>
+          <div class="ans">可以。购买时选择应用镜像即可自带可视化管理面板，日常的建站、安装插件、备份等操作都能在网页中完成。建议新手先通过面板熟悉流程，再逐步了解基础的命令行操作。</div>
+        </details>
+        <details class="reveal">
+          <summary>轻量服务器的流量用完会怎样？</summary>
+          <div class="ans">多数套餐在流量范围内不额外计费，超出后通常会限速或按量补费，具体以所选套餐规则为准。轻量服务器新人专区建议在控制台开启流量与带宽监控，设置提醒，避免在访问高峰时被动降速。</div>
+        </details>
+        <details class="reveal">
+          <summary>轻量服务器出了问题如何快速恢复？</summary>
+          <div class="ans">提前开启自动快照是最有效的办法。故障发生时通过控制台回滚到最近一次快照，通常几分钟内即可恢复。对重要数据，还建议定期下载到本地或对象存储，形成双保险。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>加入轻量服务器新人专区，领取你的入门方案</h2>
+        <p>留下你的使用场景与预算，新人专区会整理一份适合你的轻量服务器配置建议与上线清单，帮你更快完成第一次部署。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">领取新人方案</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true">轻</span><span>轻量服务器新人专区</span></a>
+        <p>专注轻量服务器新人入门，提供可落地的选购建议、配置对比与运维要点，帮助新手低成本上线项目。</p>
+      </div>
+      <div>
+        <h4>专区导航</h4>
+        <ul>
+          <li><a href="#plans">新人套餐</a></li>
+          <li><a href="#guide">入门指南</a></li>
+          <li><a href="#compare">配置对比</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习资料</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">新人资讯</a></li>
+          <li><a href="#guide">安全加固</a></li>
+          <li><a href="#compare">参数解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于专区</h4>
+        <ul>
+          <li><a href="#join">领取新人方案</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#scenes">适用场景说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 轻量服务器新人专区 · 专注轻量服务器新手入门</span>
+      <span>内容仅供参考，实际配置与费用以所选服务商页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="topBtn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('planSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#planGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var matchQuery = !q || kw.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  searchInput.addEventListener('input', applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10);
+      var numEl = btn.querySelector('.num');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        toast('点赞成功，感谢你的支持');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已收藏该轻量服务器套餐');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 领取方案按钮 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    toast('已收到你的意向，新人方案将尽快整理完成');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 导航高亮 */
+  var sections = ['plans','guide','compare','scenes','faq'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('active', href === '#' + activeId);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
