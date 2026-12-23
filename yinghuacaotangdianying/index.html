@@ -1,0 +1,806 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樱花草堂电影天堂_高清影视资源在线导航_电影天堂最新影视资讯</title>
+<meta name="description" content="樱花草堂电影天堂是面向影迷的影视资源导航与资讯站，整理电影天堂热门片单、高分推荐、影院资讯与观影指南，提供清晰分类与便捷检索服务。">
+<meta name="keywords" content="樱花草堂电影天堂,电影天堂,高清影视资源,影视导航,电影推荐">
+<meta name="author" content="樱花草堂电影天堂">
+<meta property="og:title" content="樱花草堂电影天堂_高清影视资源在线导航">
+<meta property="og:description" content="樱花草堂电影天堂整合电影天堂热门片单、高清影视导航与观影资讯，帮助影迷快速找到想看的内容。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1e2430;
+  --ink-soft:#4a5568;
+  --line:#dfe5ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --brand:#2f6f68;
+  --brand-deep:#21504b;
+  --brand-light:#e6f2f0;
+  --accent:#d9822b;
+  --accent-light:#fdf0e2;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,54,80,.09);
+  --shadow-hover:0 14px 36px rgba(31,54,80,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.95rem)}
+h3{font-size:clamp(1.08rem,1.5vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:100}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(150%) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  font-size:1.22rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:32px;height:32px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#4d9a8f);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:.5px;
+}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  color:var(--ink-soft);font-weight:600;font-size:.92rem;transition:.2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+}
+.menu-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(47,111,104,.20),transparent 62%),
+    radial-gradient(700px 360px at 2% 110%,rgba(217,130,43,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff, #f2f7f6);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3rem}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-deep);
+  font-size:.8rem;font-weight:800;letter-spacing:1px;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.35vw,1.13rem);color:var(--ink-soft);max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  padding:.7rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,111,104,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep)}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;background:var(--brand-light)}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover);border:1px solid #fff}
+.hero-card{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;padding:.85rem 1rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;font-size:.85rem;border:1px solid var(--line);
+}
+.hero-card b{color:var(--brand-deep)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{max-width:66ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .9rem;font-size:.9rem;font-family:inherit;min-width:200px;
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand)}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dcd8}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9eef5}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(33,80,75,.92);color:#fff;
+  font-size:.74rem;font-weight:800;padding:.22rem .6rem;border-radius:999px;letter-spacing:.4px;
+}
+.card-body{padding:1.05rem 1.05rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap}
+.tag{background:var(--brand-light);color:var(--brand-deep);padding:.12rem .55rem;border-radius:6px;font-weight:700;font-size:.76rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-light)}
+.mini-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.like-btn.active{background:var(--accent-light);border-color:var(--accent);color:#a35c12}
+.fav-btn.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.empty-hint{display:none;padding:1.4rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article/news */
+.news-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
+.news-item{display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:none;padding-bottom:0}
+.news-item img{width:120px;height:80px;object-fit:cover;border-radius:10px;flex:none}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.news-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+.news-item time{font-size:.78rem;color:#7d8899}
+.aside-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;display:flex;gap:.6rem}
+.aside-list li:last-child{border-bottom:none}
+.aside-list .num{color:var(--accent);font-weight:800;flex:none}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{display:block}
+
+/* info strip */
+.info-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;
+  background:linear-gradient(135deg,#21504b,#2f6f68);color:#eaf4f2;border-radius:20px;padding:2rem;
+}
+.info-strip h3{color:#fff;font-size:1.05rem;margin-bottom:.35rem}
+.info-strip p{color:#cfe3df;font-size:.9rem;margin:0}
+.info-strip .big{font-size:1.8rem;font-weight:800;color:#ffd9ae;line-height:1.2}
+
+/* footer */
+.site-footer{background:#1b2a2e;color:#c6d3d1;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer a{color:#c6d3d1}
+.site-footer a:hover{color:#fff}
+.site-footer li{padding:.22rem 0;font-size:.88rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93a4a2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1e2430;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:999;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* tablet / mobile */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}
+  .hero-visual{order:-1}
+  .news-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.2rem}
+  .nav-list a{padding:.65rem .8rem}
+  .card-grid{grid-template-columns:1fr;gap:1.1rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-card{position:static;margin-top:1rem}
+  .news-item{flex-direction:column}
+  .news-item img{width:100%;height:170px}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">樱</span>樱花草堂电影天堂
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#picks">热门片单</a></li>
+        <li><a href="#guide">选片指南</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">影视资源导航 · 精选片单</span>
+        <h1>樱花草堂电影天堂：为影迷整理清晰好用的影视导航</h1>
+        <p class="lead">樱花草堂电影天堂专注做一件事：把电影天堂体系里分散的影片信息、类型片单与观影话题整理成清晰可读的页面。无论你是想找一部适合周末独自观看的剧情片，还是需要一份适合全家共赏的高分片单，都能在这里得到方向明确的提示。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览热门片单</a>
+          <a class="btn btn-ghost" href="#guide">查看选片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8</strong><span>大内容板块</span></div>
+          <div><strong>120+</strong><span>条片单标签</span></div>
+          <div><strong>每日</strong><span>更新影视资讯</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="樱花草堂电影天堂首页展示的影院放映厅内部场景" loading="lazy">
+        </figure>
+        <div class="hero-card"><span class="dot" aria-hidden="true"></span><span><b>本周推荐</b> · 高分片单已更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="picks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Popular Picks</span>
+        <h2>樱花草堂电影天堂热门片单与分类筛选</h2>
+        <p>片单按题材与观影场景分组整理，点击标签即可快速筛选，也可以直接搜索片名或关键词。每张卡片都标明类型、时长与推荐理由，帮助你更快做出选择。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="剧情" type="button">剧情</button>
+        <button class="chip" data-filter="悬疑" type="button">悬疑</button>
+        <button class="chip" data-filter="动画" type="button">动画</button>
+        <button class="chip" data-filter="纪录" type="button">纪录</button>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索片单</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词…" autocomplete="off">
+          <button class="mini-btn" id="clearSearch" type="button">清空</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="剧情" data-title="晚风里的旧书铺 剧情片单">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="剧情片《晚风里的旧书铺》旧书店书桌场景" loading="lazy">
+            <span class="badge">剧情 · 高分</span>
+          </figure>
+          <div class="card-body">
+            <h3>晚风里的旧书铺</h3>
+            <p>以旧书店为线索的慢节奏生活流剧情片，适合周末夜晚安静观看，镜头克制、配乐细腻。</p>
+            <div class="card-meta"><span class="tag">剧情</span><span>118 分钟</span><span>口碑 8.7</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="128" aria-pressed="false">♡ 喜欢 128</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="雾港第七码头 悬疑推理">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="悬疑推理片《雾港第七码头》港口夜景" loading="lazy">
+            <span class="badge">悬疑 · 推理</span>
+          </figure>
+          <div class="card-body">
+            <h3>雾港第七码头</h3>
+            <p>海港小镇连环失踪案的缜密推理，线索铺设工整，中段反转较有分量，适合喜欢解谜的观众。</p>
+            <div class="card-meta"><span class="tag">悬疑</span><span>132 分钟</span><span>口碑 8.4</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="96" aria-pressed="false">♡ 喜欢 96</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画" data-title="云上列车的时间表 亲子动画">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="亲子动画《云上列车的时间表》云端旅程画面" loading="lazy">
+            <span class="badge">动画 · 亲子</span>
+          </figure>
+          <div class="card-body">
+            <h3>云上列车的时间表</h3>
+            <p>手绘质感的亲子动画，讲一个关于时间与告别的温柔故事，画面明亮，适合与孩子一同观看。</p>
+            <div class="card-meta"><span class="tag">动画</span><span>95 分钟</span><span>口碑 8.9</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="154" aria-pressed="false">♡ 喜欢 154</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纪录" data-title="山脊之上 自然纪录">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="自然纪录片《山脊之上》高山森林航拍画面" loading="lazy">
+            <span class="badge">纪录 · 自然</span>
+          </figure>
+          <div class="card-body">
+            <h3>山脊之上</h3>
+            <p>跟随拍摄团队穿越四季拍摄高山生态，解说沉稳，影像质量突出，是自然纪录片爱好者值得补看的一部。</p>
+            <div class="card-meta"><span class="tag">纪录</span><span>108 分钟</span><span>口碑 9.1</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="187" aria-pressed="false">♡ 喜欢 187</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="剧情" data-title="长夏未寄 青春剧情">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=700&q=70" alt="青春剧情片《长夏未寄》黄昏海边画面" loading="lazy">
+            <span class="badge">剧情 · 青春</span>
+          </figure>
+          <div class="card-body">
+            <h3>长夏未寄</h3>
+            <p>以小镇毕业季为背景的青春群像，处理克制，不刻意煽情，适合在夏天结束后重温一次。</p>
+            <div class="card-meta"><span class="tag">剧情</span><span>104 分钟</span><span>口碑 8.2</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="73" aria-pressed="false">♡ 喜欢 73</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-title="倒带指令 科幻悬疑">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=700&q=70" alt="科幻悬疑片《倒带指令》太空与星轨画面" loading="lazy">
+            <span class="badge">悬疑 · 科幻</span>
+          </figure>
+          <div class="card-body">
+            <h3>倒带指令</h3>
+            <p>时间循环设定下的精神悬疑，结构精巧，回收伏笔干净利落，讨论度相当高的一部作品。</p>
+            <div class="card-meta"><span class="tag">悬疑</span><span>126 分钟</span><span>口碑 8.5</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-like="142" aria-pressed="false">♡ 喜欢 142</button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的片单，试试更换关键词或切换分类标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2>选片指南：如何在电影天堂类站点高效找到好片</h2>
+        <p>面对海量条目，真正节省时间的不是不停刷新，而是建立一套筛选顺序。樱花草堂电影天堂把选片过程拆成四步，帮助影迷在十分钟内锁定今晚要看的内容。</p>
+      </div>
+      <div class="info-strip">
+        <div>
+          <span class="big">01</span>
+          <h3>先定场景</h3>
+          <p>独自深夜、家庭共看还是朋友聚会，场景决定了片长与情绪基调，先缩小范围再谈类型。</p>
+        </div>
+        <div>
+          <span class="big">02</span>
+          <h3>再看标签</h3>
+          <p>用题材标签和时长筛掉不合适的条目，避免被标题吸引后看到一半弃片。</p>
+        </div>
+        <div>
+          <span class="big">03</span>
+          <h3>核对口碑</h3>
+          <p>关注评分区间与评价数量，优先查看带具体描述的短评，而非单一数字。</p>
+        </div>
+        <div>
+          <span class="big">04</span>
+          <h3>留作片单</h3>
+          <p>把犹豫的条目加入收藏夹，等周末统一挑选，减少反复搜索带来的时间浪费。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem" class="panel">
+        <h3>不同观众的观影偏好参考</h3>
+        <p>偏爱强情节的观众可以优先关注悬疑与犯罪类型，这类作品通常在前二十分钟就抛出核心矛盾，节奏紧凑；喜欢沉浸氛围的观众可以多留意文艺剧情片与生活流作品，它们在摄影与配乐上投入更多；有孩子的家庭建议选择动画与温情题材，画面色彩明亮、情节冲突温和；想在下班后彻底放松的人，则可以从喜剧、轻纪录片和短篇合集入手。樱花草堂电影天堂在每条记录的卡片上都保留了类型、时长与口碑信息，正是为了让这些偏好判断有据可依。</p>
+        <p>需要说明的是，观影体验与个人状态密切相关。同一部作品在不同时间观看，感受可能完全不同。因此在参考片单时，不必过度纠结于分数高低，更重要的是确认题材与时长是否契合当下的精力与心情。这也是本站在整理电影天堂相关条目时，始终保留“推荐理由”一栏的原因：一句具体的说明，往往比一个抽象的数字更有参考价值。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Film News</span>
+        <h2>影视资讯与观影话题</h2>
+        <p>围绕上映动态、影展消息与类型片讨论，整理近期值得关注的影视资讯，帮助影迷把握院线与流媒体的节奏变化。</p>
+      </div>
+      <div class="news-grid">
+        <div class="panel">
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70" alt="冬季院线新片档期公布的影迷观影场景" loading="lazy">
+            <div>
+              <time datetime="2026-12-03">2026年12月3日</time>
+              <h3>冬季院线档期公布，类型片竞争进入密集期</h3>
+              <p>多部悬疑与家庭题材作品集中在十二月上映，排片密度提升的同时也让观众有了更细分的选择空间。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=400&q=70" alt="电影节展映现场观众入场画面" loading="lazy">
+            <div>
+              <time datetime="2026-11-26">2026年11月26日</time>
+              <h3>华语单元展映收官，现实题材获得高讨论度</h3>
+              <p>本届展映中现实题材与纪录片数量明显增加，观众对于真实叙事的接受度持续走高。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=400&q=70" alt="影院银幕放映中的光影画面" loading="lazy">
+            <div>
+              <time datetime="2026-11-18">2026年11月18日</time>
+              <h3>流媒体同步窗口期调整，观影习惯出现新变化</h3>
+              <p>窗口期缩短让不少观众从“等待上线”转向“就近选择”，也促使影视导航类站点优化分类结构。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=400&q=70" alt="影视资料馆内整理片单与资料的工作人员" loading="lazy">
+            <div>
+              <time datetime="2026-11-09">2026年11月9日</time>
+              <h3>经典片修复计划推进，老片重映进入常态化</h3>
+              <p>多部经典作品完成修复后重返银幕，也让片单类内容的价值被更多人重新认识。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="panel" aria-label="热门话题">
+          <h3>本周热门话题</h3>
+          <ul class="aside-list">
+            <li><span class="num">1</span><span>冬季悬疑片应该如何避免踩坑</span></li>
+            <li><span class="num">2</span><span>亲子观影的时长与题材边界</span></li>
+            <li><span class="num">3</span><span>纪录片爱好者年末片单整理</span></li>
+            <li><span class="num">4</span><span>如何写好一条有参考价值的影评</span></li>
+            <li><span class="num">5</span><span>影院与居家观影的体验差异</span></li>
+            <li><span class="num">6</span><span>高分老片的重新观看价值</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于樱花草堂电影天堂的常见问题</h2>
+        <p>将影迷最常提出的问题集中说明，点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">樱花草堂电影天堂提供哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">本站围绕电影天堂相关片单与影视资讯展开，包含热门片单筛选、选片指南、影视资讯与观影话题等板块，核心目的是帮助影迷整理信息、快速定位想看的内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速筛选出适合自己的片单？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">在热门片单板块，可以直接点击类型标签过滤，例如剧情、悬疑、动画与纪录；也可以在搜索框输入片名关键词，结果会实时更新。片子犹豫不决时，可先点击收藏，之后统一对比。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面上的评分与口碑信息如何理解？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">口碑数值是综合观众反馈的参考指标，用于快速排序与初步判断，并不代表绝对结论。建议结合卡片上的推荐理由与类型说明一起阅读，再决定是否观看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和喜欢功能会保存我的选择吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">喜欢与收藏会在当前会话中显示状态变化，并即时更新数字，方便你在浏览过程中标记感兴趣的条目。切换页面后可通过重新筛选再次定位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向本站推荐新的片单或资讯线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可通过页脚的联系方式提交推荐，注明片名、类型与推荐理由。编辑会结合内容质量与观众需要，定期整理并纳入片单或资讯板块。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About</span>
+        <h2>关于樱花草堂电影天堂</h2>
+        <p>我们相信，好的影视导航不是堆叠条目，而是替观众完成第一轮筛选。</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem">
+        <div class="panel">
+          <h3>内容原则</h3>
+          <p>樱花草堂电影天堂坚持围绕片单与资讯做结构化整理：每条记录都有明确的类型、时长与推荐理由，避免只给标题不给信息的做法。文字表述以客观描述为主，减少夸张用语，让读者能快速判断是否与自己口味匹配。</p>
+        </div>
+        <div class="panel">
+          <h3>更新节奏</h3>
+          <p>片单板块按周更新，影视资讯保持在每周至少一次的信息整理频率。遇到影展、档期调整等集中事件时，会临时增加专题条目，方便影迷在短时间内了解整体变化。</p>
+        </div>
+        <div class="panel">
+          <h3>联系我们</h3>
+          <p>合作与内容建议邮箱：hello@yinghuacaotang.example<br>编辑反馈时间：工作日上午九点至下午六点。<br>欢迎影迷提交片单推荐，也欢迎指出页面中的信息偏差。</p>
+          <div class="card-actions">
+            <button class="mini-btn" id="copyLink" type="button">复制本页链接</button>
+            <button class="mini-btn" id="shareBtn" type="button">分享给影迷朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>樱花草堂电影天堂</h3>
+        <p style="font-size:.88rem;color:#a9bab8">面向影迷的影视资源导航与资讯整理平台，专注片单分类、观影指南与影视话题讨论，让你少花时间找片，多花时间看电影。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#picks">热门片单</a></li>
+          <li><a href="#guide">选片指南</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#picks">剧情片单</a></li>
+          <li><a href="#picks">悬疑推理</a></li>
+          <li><a href="#picks">亲子动画</a></li>
+          <li><a href="#picks">自然纪录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">关于我们</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#guide">选片指南</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 樱花草堂电影天堂 · 内容仅作片单与资讯整理参考</span>
+      <span>电影天堂 · 高清影视资源导航 · 观影指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(menuToggle){
+    menuToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded',open?'true':'false');
+      menuToggle.textContent=open?'✕ 关闭':'☰ 导航';
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+        menuToggle.textContent='☰ 导航';
+      }
+    });
+  }
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var clearSearch=document.getElementById('clearSearch');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')+' '+card.textContent).toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okKw=(kw===''||title.indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyHint.style.display=visible===0?'block':'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+  if(clearSearch){
+    clearSearch.addEventListener('click',function(){
+      searchInput.value='';
+      applyFilter();
+      searchInput.focus();
+    });
+  }
+
+  /* 喜欢 / 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      var base=parseInt(btn.getAttribute('data-like'),10);
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=(active?'♥ 已喜欢 ':'♡ 喜欢 ')+(active?base+1:base);
+      showToast(active?'已加入喜欢列表':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      btn.textContent=active?'★ 已收藏':'☆ 收藏';
+      showToast(active?'已收藏该片单':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 / 分享 */
+  var copyLink=document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制到剪贴板');
+        }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+      }
+    });
+  }
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,text:'樱花草堂电影天堂 · 影视资源导航',url:window.location.href})
+          .then(function(){showToast('分享已完成');})
+          .catch(function(){showToast('已取消分享');});
+      }else{
+        showToast('可复制本页链接后发送给影迷朋友');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+    var sections=document.querySelectorAll('main section[id]');
+    var current='top';
+    sections.forEach(function(sec){
+      if(sec.getBoundingClientRect().top<=120){current=sec.id;}
+    });
+    document.querySelectorAll('.nav-list a').forEach(function(a){
+      var href=a.getAttribute('href');
+      a.setAttribute('aria-current',href==='#'+current?'true':'false');
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"樱花草堂电影天堂",
+  "alternateName":"樱花草堂电影天堂影视导航",
+  "url":"https://yinghuacaotang.example/",
+  "description":"樱花草堂电影天堂是面向影迷的影视资源导航与资讯站，整理电影天堂热门片单、高分推荐、影院资讯与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://yinghuacaotang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"樱花草堂电影天堂",
+  "url":"https://yinghuacaotang.example/",
+  "email":"hello@yinghuacaotang.example",
+  "description":"专注电影天堂相关片单整理与影视资讯导航的影迷内容平台。"
+}
+</script>
+</body>
+</html>
